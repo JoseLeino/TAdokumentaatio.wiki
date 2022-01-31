@@ -20,3 +20,5 @@ Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun lii
 
 | Alkuperäinen lähettäjä | Alkuperäinen lähetysportti | Alkuperäinen vastaanottaja | Alkuperäinen v:ottoportti | Muunettu lähettäjä | Muunettu lähettäjän portti | 
 |---|---|---|---|---|---|
+|192.168.196.100 | 5237 | 123.77.1.10 | 80 | 86.88.124.2 | 9000 
+|192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.88.124.2 | 9001
