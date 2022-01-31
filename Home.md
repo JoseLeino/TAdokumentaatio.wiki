@@ -17,3 +17,6 @@ on hylättävä kaikki paketit, joissa on lähettäjänä tai vastaanottajana jo
 Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkisesksi osoitteeksi Network Addres Translation - palvelussa (NAT).
 
 ![NAT-Palvelu](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/NAT-Palvelu.png)
+
+| Alkuperäinen lähettäjä | Alkuperäinen lähetysportti | Alkuperäinen vastaanottaja | Alkuperäinen v:ottoportti | Muunettu lähettäjä | Muunettu lähettäjän portti | 
+|---|---|---|---|---|---|
