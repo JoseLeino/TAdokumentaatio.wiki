@@ -83,6 +83,7 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
+¨¨¨¨
 
    Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
     0100 .... = Version: 4
@@ -102,6 +103,8 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
     Header Checksum: 0x0000 [validation disabled]
     Source Address: 192.168.196.130
     Destination Address: 192.168.196.10
+
+¨¨¨¨
 
 
 
