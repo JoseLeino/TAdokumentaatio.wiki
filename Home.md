@@ -83,7 +83,7 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
-¨¨¨
+
 Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -105,4 +105,3 @@ Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
 
 
 
-¨¨¨
