@@ -74,4 +74,5 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
     Type: IPv4 (0x0800)
 
 
-
+## IP-Datagrammi
+IP-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/IPv4)
