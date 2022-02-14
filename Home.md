@@ -79,6 +79,30 @@ IP-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/
 Yksinkertaistettuna rakenne on seuraava :  ![IPDatagram](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Pdatagrammi.png)
 
 ##  UDP-Datagrammi
-lyhyitä ja rutiininluonteisia sanomia lähettäessä
+lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokollaa
 
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
+
+¨¨¨
+Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 40
+    Identification: 0x4d61 (19809)
+    Flags: 0x40, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 128
+    Protocol: TCP (6)
+    Header Checksum: 0x0000 [validation disabled]
+    Source Address: 192.168.196.130
+    Destination Address: 192.168.196.10
+
+
+
+¨¨¨
