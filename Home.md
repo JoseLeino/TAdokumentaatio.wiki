@@ -76,3 +76,4 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
 
 ## IP-Datagrammi
 IP-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/IPv4)
+Yksinkertaistettuna rakenne on seuraava :  ![IPDatagram](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Pdatagrammi.png)
