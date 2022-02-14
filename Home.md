@@ -21,6 +21,8 @@ Ipv4-osoitteessa on kaiken kaikkiaan 32 biittiä. Maski kertoo kuinka monta niis
 
 Verkko-osan pituus ei välttämättä noudata  luokkajakoa, vaan kaikki vaihtoehdot 1-30 biitin välillä ovat mahdollisia. pienimpään mahdolliseen verkoon tarvitaan kaksi laitetta, jolloin osoitteitta on 4: verkkonosoite, 1. kone, 2.Verkon levitysosoite (broadcast), Tälläisiä verkkoja käytetään reittittimien välillä. Seuraavassa kuvassa on orfanisaation ja sen operaattorin välinen valokuituverkko eli ns. linkkiverkko.
 
+
+
 ## Osoitteenkääntöpalvelu
 Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkisesksi osoitteeksi Network Addres Translation - palvelussa (NAT).
 
