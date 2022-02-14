@@ -41,4 +41,4 @@ Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun lii
 |192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.88.124.2 | 9001
 
 >:warning: Kaikki sovellukset eivät käytä porttinumerointia lainkaa. Esimerkiksi PING käyttää ICMP-protokollaa (Internet Control Management Protocol).
-Koska ICMP:ssä ei ole porttinumeroita useampi kone ei voi pingata samaa internetosoitetta.
+Koska ICMP:ssä ei ole porttinumeroita, useampi kone ei voi pingata samaa internetosoitetta. Ping vastaukset (ICMP Reply) internetistä tulevat sille koneelle, jolka ensimäisen aloitti niiden lähettämisen. Toinen kone ei saa vastauksia lainkaan. Koska toisen koneen vastaukset menevät ensimäiselle koneelle sen palomuuri hylkää liikenteen.
