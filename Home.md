@@ -57,7 +57,6 @@ Kehyksen ensimmäinen tieto on tahdistuskuovio, josta verkkokortti tietää, ett
 Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireShark):
 '''
     Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
-   
     Encapsulation type: Ethernet (1)
     Frame Length: 54 bytes (432 bits)
     Capture Length: 54 bytes (432 bits)
@@ -73,6 +72,6 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
         .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-
+'''
 
 
