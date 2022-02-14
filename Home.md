@@ -27,6 +27,7 @@ Kun kone ottaa yhteyden toiseen koneeseen, sen tiedettävä kohdekoneen IP-osoit
 
 UDP-Protokollaa (User datagram protocol) käyttäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta- Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukana palvelimelle menee tieto asiakkaan käyttämästä IP-osoitteesta ja porttinumerosta. UDP on ns. yhteydetön protokolla, jossa paketit lähetettään siitä erikseen sopimatta. Pakettien perille menoa ei myöskään tarkaisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (Send and pray protocol). Käytetään lähinnä pikkusovellusten kanssa. Esim DNS-palvelu perustuu UDP-Protokollaan. Siinä palvelimet käyttävät porttiaa 53 . portteja on kaiken kaikkiaan 65535 kpl.
 
+Jos tarvitaan luotettavaa yhteyttä, käytetään tcp-protokollaa (Transmission control protocol). Siinä socket muodostetaan samalla tavalla. yhteyttä ei kuitenkaa voida avata, ennen kuin sen muodostamisesta on sovittu. Yhteyden aikana laitteet ilmoittavat toisilleen kuinka paljon dataa ne kulloinkin suostuvat ottamaan vastaan ja kuittaavat saamansa paketit määrävälein. Monimutkainen ja hitaampi, mutta luotettava. Käytetään suuremmissa palveluissa esim. Web-palvelut HTTP ja HTTPS käyttävät TCP-protokollaa. 
 
 
 ##  Osoitteenkääntöpalvelu
@@ -39,4 +40,5 @@ Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun lii
 |192.168.196.100 | 5237 | 123.77.1.10 | 80 | 86.88.124.2 | 9000 
 |192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.88.124.2 | 9001
 
-
+>:warning: Kaikki sovellukset eivät käytä porttinumerointia lainkaa. Esimerkiksi PING käyttää ICMP-protokollaa (Internet Control Management Protocol).
+Koska ICMP:ssä ei ole porttinumeroita useampi kone ei voi pingata samaa internetosoitetta.
