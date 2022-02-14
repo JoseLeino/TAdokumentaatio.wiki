@@ -55,8 +55,9 @@ Kehyksen ensimmäinen tieto on tahdistuskuovio, josta verkkokortti tietää, ett
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Ethernet%20Kehys.png)
 
 Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireShark):
-''' Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
-    Interface id: 0 (\Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A})
+'''
+    Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
+   
     Encapsulation type: Ethernet (1)
     Arrival Time: Feb 14, 2022 13:18:47.697256000 FLE Standard Time
     [Time shift for this packet: 0.000000000 seconds]
@@ -70,8 +71,6 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:tcp]
-    [Coloring Rule Name: TCP RST]
-    [Coloring Rule String: tcp.flags.reset eq 1]
 Ethernet II, Src: VMware_14:be:18 (00:0c:29:14:be:18), Dst: VMware_04:e6:7e (00:0c:29:04:e6:7e)
     Destination: VMware_04:e6:7e (00:0c:29:04:e6:7e)
         Address: VMware_04:e6:7e (00:0c:29:04:e6:7e)
