@@ -25,10 +25,11 @@ Verkko-osan pituus ei välttämättä noudata  luokkajakoa, vaan kaikki vaihtoeh
 # Yhteydet ja Portit
 Kun kone ottaa yhteyden toiseen koneeseen, sen tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. Socetin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.![UDP-yhteys](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20yhteys.png)
 
+UDP-Protokollaa (User datagram protocol) käyttäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta- Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukana palvelimelle menee tieto asiakkaan käyttämästä IP-osoitteesta ja porttinumerosta. UDP on ns. yhteydetön protokolla, jossa paketit lähetettään siitä erikseen sopimatta. Pakettien perille menoa ei myöskään tarkaisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (Send and pray protocol). Käytetään lähinnä pikkusovellusten kanssa. Esim DNS-palvelu perustuu UDP-Protokollaan. Siinä palvelimet käyttävät porttiaa 53 . portteja on kaiken kaikkiaan 65535 kpl.
 
 
 
-## Osoitteenkääntöpalvelu
+##  Osoitteenkääntöpalvelu
 Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkisesksi osoitteeksi Network Addres Translation - palvelussa (NAT).
 
 ![NAT-Palvelu](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/NAT-Palvelu.png)
