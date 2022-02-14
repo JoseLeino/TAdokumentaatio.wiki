@@ -13,6 +13,13 @@ Intranet-osoitteeesta tulevaa tai niihin menevää liikennettä ei saa välittä
 
 on hylättävä kaikki paketit, joissa on lähettäjänä tai vastaanottajana jokin em.intranet-osoite.
 
+## Verkkopeitteet
+Ip-osoitteessa on aina kaksi osaa: verkko-osa (network) ja koneosa (host). Nykyisin luokkajakoa ei enää käytetä, vaan verkko- ja koneosien raja kerroyaan verkkopeitteen (maskin) avulla. Käyttössä on 2 tapaa.
+
+### Luokattomat osoitteet
+Ipv4-osoitteessa on kaiken kaikkiaan 32 biittiä. Maski kertoo kuinka monta niistä kuuluu verkon osoitteeseen. Esim 192.168.196.100/24 merkintä kertoo, että osoitteen alusta 24 biittiä on verkkoa ja viimeiset 32-24 = 8 biittiä kuuluvat koneosaan.
+
+Verkko-osan pituus ei välttämättä noudata  luokkajakoa, vaan kaikki vaihtoehdot 1-30 biitin välillä ovat mahdollisia. pienimpään mahdolliseen verkoon tarvitaan kaksi laitetta, jolloin osoitteitta on 4: verkkonosoite, 1. kone, 2.Verkonlevitys osoite (broadcast)
 ## Osoitteenkääntöpalvelu
 Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkisesksi osoitteeksi Network Addres Translation - palvelussa (NAT).
 
