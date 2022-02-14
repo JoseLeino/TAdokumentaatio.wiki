@@ -59,12 +59,10 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
     Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
    
     Encapsulation type: Ethernet (1)
-    Frame Number: 639
     Frame Length: 54 bytes (432 bits)
     Capture Length: 54 bytes (432 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
-    [Protocols in frame: eth:ethertype:ip:tcp]
     Ethernet II, Src: VMware_14:be:18 (00:0c:29:14:be:18), Dst: VMware_04:e6:7e (00:0c:29:04:e6:7e)
     Destination: VMware_04:e6:7e (00:0c:29:04:e6:7e)
         Address: VMware_04:e6:7e (00:0c:29:04:e6:7e)
