@@ -23,8 +23,8 @@ Verkko-osan pituus ei välttämättä noudata  luokkajakoa, vaan kaikki vaihtoeh
 ![Operaattorin linkkiverkkot](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Operaattorienlinkkiverkkot.png)
 
 # Yhteydet ja Portit
-Kun kone ottaa yhteyden toiseen koneeseen, sen tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. Socetin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.
-![UDP-yhteys](![UDP-yhteys](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20yhteys.png)https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20yhteys.png)
+Kun kone ottaa yhteyden toiseen koneeseen, sen tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. Socetin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.![UDP-yhteys](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20yhteys.png)
+
 
 
 
