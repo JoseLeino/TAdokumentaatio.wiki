@@ -42,3 +42,9 @@ Intranet-osoitetta käytetään organisaatioiden sisäisissä verkoissa. Kun lii
 
 >:warning: Kaikki sovellukset eivät käytä porttinumerointia lainkaa. Esimerkiksi PING käyttää ICMP-protokollaa (Internet Control Management Protocol).
 Koska ICMP:ssä ei ole porttinumeroita, useampi kone ei voi pingata samaa internetosoitetta. Ping vastaukset (ICMP Reply) internetistä tulevat sille koneelle, jolka ensimäisen aloitti niiden lähettämisen. Toinen kone ei saa vastauksia lainkaan. Koska toisen koneen vastaukset menevät ensimäiselle koneelle sen palomuuri hylkää liikenteen.
+
+# Protokollat ja kapselointi
+
+Lähiverkossa dataa siirretään ethernet-kehyksinä. Niiden sisällä kulkevat korkeamman tason protokollat. Sisäkkäisten pakettirakenteiden käyttämistä kutsutaan kapseloinniksi (Encapsulation). Kullekkin kapselille on käyttöjärjestlmässä oma komponentti. Rakennetta voidaan kuvata myös erilaisten kerrosmallien avulla. Niistä tunnetuin on ISO:n OSI-malli.
+
+![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Kapselointi.png)
