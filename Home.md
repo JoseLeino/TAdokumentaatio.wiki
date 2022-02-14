@@ -55,7 +55,7 @@ Kehyksen ensimmäinen tieto on tahdistuskuovio, josta verkkokortti tietää, ett
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Ethernet%20Kehys.png)
 
 Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireShark):
-¨¨¨¨shell  Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
+¨¨¨¨ Frame 639: 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
     Interface id: 0 (\Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A})
     Encapsulation type: Ethernet (1)
     Arrival Time: Feb 14, 2022 13:18:47.697256000 FLE Standard Time
