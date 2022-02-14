@@ -81,4 +81,4 @@ Yksinkertaistettuna rakenne on seuraava :  ![IPDatagram](https://github.com/Jose
 ##  UDP-Datagrammi
 lyhyitä ja rutiininluonteisia sanomia lähettäessä
 
-![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Pdatagrammi.png)
+![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datagrammi.png)
