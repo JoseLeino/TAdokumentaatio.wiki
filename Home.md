@@ -84,7 +84,6 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
 ¨¨¨¨
-
    Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -103,8 +102,11 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
     Header Checksum: 0x0000 [validation disabled]
     Source Address: 192.168.196.130
     Destination Address: 192.168.196.10
-
 ¨¨¨¨
 
+## TCP-Segmentti
+Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-Protokollaa. Siinä on mekanismit yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetään yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (Flow control). Kättely tapahtuu lippujen (Flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus [Wikipediasta](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
+
+![Yksinkertaistaistettu TCP-Segmenttin rakenne](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/TCP-Segmentti.png)
 
 
