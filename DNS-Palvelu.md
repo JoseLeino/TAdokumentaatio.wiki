@@ -15,3 +15,6 @@ DNS-palvelu toimii kolmen eri tekniikan sekamuotona.
 4. Kysy .com-päätteistä vastaavalta nimipalvelimelta. palautetaan niiden IP-osoitelista
 6. Kysy .ibm nimipalvelimelta, palautetaan lista ibm.n julkisista nimipalvelimista
 8. Lopullinen vastaus wwww.ibm.com + lista sen käyttämistä IP-osoitteista
+
+
+![repulsiivinen versio](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Reprsiivinen.png)
