@@ -24,7 +24,7 @@ Edellisessä kaappauksessa nähdään että DHCP-palvelin on tehnyt tarjouksen (
 
 Seuraavassa tulosteessa näkyy koneelle tarjotut IP-asetukset:
 
-'''
+```
 Frame 108: 342 bytes on wire (2736 bits), 342 bytes captured (2736 bits) on interface \Device\NPF_{D27B3BE4-D9BD-480B-B676-07C1E05DD00A}, id 0
 Ethernet II, Src: VMware_04:e6:7e (00:0c:29:04:e6:7e), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
 Internet Protocol Version 4, Src: 192.168.196.10, Dst: 255.255.255.255
@@ -67,4 +67,4 @@ Dynamic Host Configuration Protocol (Offer)
         Domain Name: firma.intra
     Option: (255) End
 
-'''
+```
