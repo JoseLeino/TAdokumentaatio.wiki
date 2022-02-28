@@ -13,7 +13,6 @@ Saatuaan tarjouksen DHCP-asiakas pyytää saada ottaa tarjouksen mukaiset asetuk
 
 ## Asetusten uudistaminen
 Kun kone saa ensimäisen kerran itselleen asetukset, se yrittää uudistaa niitä, kun puolet asetusten voimassaoloajasta (Lease Time) on kulunut. Tämä tapahtuu lähettämällä **DHCP-Request**-Viesti uudelleen. Jos saadaan vastauksesksi **DHCP-ACK**-viesti, samoja asetuksia voi käyttää edelleen. Jos viesti on **DHCP NAK**, osoitepyyntö aloitetaan alusta (Discovery - Offer - Request - ACK)
-
 ´´´
 73	18.909504	0.0.0.0	255.255.255.255  	DHCP    344     DHCP Discover - Transaction ID 0xff26d77f
 77	19.343744	0.0.0.0	255.255.255.255	        DHCP 	370	DHCP Request  - Transaction ID 0xff26d77f
