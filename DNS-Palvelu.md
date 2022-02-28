@@ -14,4 +14,4 @@ DNS-palvelu toimii kolmen eri tekniikan sekamuotona.
 2. Kysy juuresta, palautetaan juuripalvelinten IP-Osoitteet (tallennettu palvelimen `root hint`asetukseen)
 4. Kysy .com-päätteistä vastaavalta nimipalvelimelta. palautetaan niiden IP-osoitelista
 6. Kysy .ibm nimipalvelimelta, palautetaan lista ibm.n julkisista nimipalvelimista
-8.Lopullinen vastaus wwww.ibm.com + lista sen käyttämistä IP-osoitteista
+8. Lopullinen vastaus wwww.ibm.com + lista sen käyttämistä IP-osoitteista
