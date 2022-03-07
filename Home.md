@@ -84,24 +84,12 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
 ´´´
-Frame 176: 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits) on interface \Device\NPF_{BF491846-201B-4E29-AEFD-6D46F72FCF8E}, id 0
-    
-    Encapsulation type: Ethernet (1)
-    Frame Length: 126 bytes (1008 bits)
-    Capture Length: 126 bytes (1008 bits)
-    [Frame is marked: False]
-    [Frame is ignored: False]
-        
-Ethernet II, Src: VMware_61:cf:ee (00:0c:29:61:cf:ee), Dst: VMware_b1:55:90 (00:0c:29:b1:55:90)
-    Destination: VMware_b1:55:90 (00:0c:29:b1:55:90)
-        Address: VMware_b1:55:90 (00:0c:29:b1:55:90)
-        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
-        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: VMware_61:cf:ee (00:0c:29:61:cf:ee)
-        Address: VMware_61:cf:ee (00:0c:29:61:cf:ee)
-        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
-        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Type: IPv4 (0x0800)
+User Datagram Protocol, Src Port: 65336, Dst Port: 53
+    Source Port: 65336
+    Destination Port: 53
+    Length: 42
+    Checksum: 0x0a19 [unverified]
+
 ´´´´
 ## TCP-Segmentti
 Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-Protokollaa. Siinä on mekanismit yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetään yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (Flow control). Kättely tapahtuu lippujen (Flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus [Wikipediasta](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
