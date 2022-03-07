@@ -83,27 +83,26 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
-¨¨¨¨
-   Internet Protocol Version 4, Src: 192.168.196.130, Dst: 192.168.196.10
-    0100 .... = Version: 4
-    .... 0101 = Header Length: 20 bytes (5)
-    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
-        0000 00.. = Differentiated Services Codepoint: Default (0)
-        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
-    Total Length: 40
-    Identification: 0x4d61 (19809)
-    Flags: 0x40, Don't fragment
-        0... .... = Reserved bit: Not set
-        .1.. .... = Don't fragment: Set
-        ..0. .... = More fragments: Not set
-    ...0 0000 0000 0000 = Fragment Offset: 0
-    Time to Live: 128
-    Protocol: TCP (6)
-    Header Checksum: 0x0000 [validation disabled]
-    Source Address: 192.168.196.130
-    Destination Address: 192.168.196.10
-¨¨¨¨
-
+´´´
+Frame 176: 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits) on interface \Device\NPF_{BF491846-201B-4E29-AEFD-6D46F72FCF8E}, id 0
+    
+    Encapsulation type: Ethernet (1)
+    Frame Length: 126 bytes (1008 bits)
+    Capture Length: 126 bytes (1008 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+        
+Ethernet II, Src: VMware_61:cf:ee (00:0c:29:61:cf:ee), Dst: VMware_b1:55:90 (00:0c:29:b1:55:90)
+    Destination: VMware_b1:55:90 (00:0c:29:b1:55:90)
+        Address: VMware_b1:55:90 (00:0c:29:b1:55:90)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_61:cf:ee (00:0c:29:61:cf:ee)
+        Address: VMware_61:cf:ee (00:0c:29:61:cf:ee)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+´´´´
 ## TCP-Segmentti
 Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-Protokollaa. Siinä on mekanismit yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetään yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (Flow control). Kättely tapahtuu lippujen (Flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus [Wikipediasta](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
 
