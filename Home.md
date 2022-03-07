@@ -84,13 +84,11 @@ lyhyitä ja rutiininluonteisia sanomia lähettäessä käytetään UDP-protokoll
 ![](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/UDP%20datgrammi.png)
 
 ´´´
-
 User Datagram Protocol, Src Port: 65336, Dst Port: 53
     Source Port: 65336
     Destination Port: 53
     Length: 42
     Checksum: 0x0a19 [unverified]
-
 ´´´´
 ## TCP-Segmentti
 Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-Protokollaa. Siinä on mekanismit yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetään yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (Flow control). Kättely tapahtuu lippujen (Flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus [Wikipediasta](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
