@@ -20,3 +20,4 @@ DNS-palvelu toimii kolmen eri tekniikan sekamuotona.
 
 
 ![repulsiivinen versio](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Reprsiivinen.png)
+Rekursiivisessa kyselyssä oma DNS-palvelin huolehtii kyselystä asiakkaan puolesta ja tallentaa saamansa vastauksen muita asiakkaita varten välimuistiinsa (DNS Cache). Esimerkissä IBM:n DNS-palvelin kertoo Rasekon DNS-palvelimelle, kuinka kauan se saa pitää tieto välimuistissaan.
