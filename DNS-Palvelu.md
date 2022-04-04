@@ -25,3 +25,4 @@ Rekursiivisessa kyselyssä oma DNS-palvelin huolehtii kyselystä asiakkaan puole
 ## Forwarder-palvelimien käyttäminen
 Nykyisin käytetään Forwarder-palvelimia. Organisaatio välittää ulkopuolisia koneita koskevat kyselyt oman Internet-operaattorinsa DNS-palvleimelle, jonka välimuistista vastaus löytyy hyvin suurella todennäköisyydellä.
 ![forward](https://github.com/JoseLeino/TAdokumentaatio/blob/main/Docs/Pictures/Forwarder.png)
+VMWare-verkoissa käytetään ensimmäisenä Forwarder-palvelinena VMWaren omaa DNS-palvelinta.
